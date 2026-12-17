@@ -15,15 +15,16 @@ author_profile: true
 
 😃🌞♎️👫☕️🍵🎾🎧
 
-**I am currently a Ph.D. student major in Control Science and Engineering at [School of Artificial Intelligence and Robotics](http://robotics.hnu.edu.cn/) and [National Engineering Research Center for Robot Visual Perception and Control Technology (机器人视觉感知与控制技术国家工程研究中心)](https://robot.hnu.edu.cn/), [Hunan University (HNU)](http://www-en.hnu.edu.cn/), working under the supervision of Prof. [Min Liu (刘敏)](https://robotics.hnu.edu.cn/info/1176/3087.htm) and Prof. [Yaonan Wang (王耀南院士)](https://robotics.hnu.edu.cn/info/1176/3098.htm). My research interest lies in robot vision, particularly in multimodal learning for industrial robots. 
-Before entering Hunan University, I received my M.Eng. (supervised by Prof. [Kai Hu](https://jwxy.xtu.edu.cn/info/1147/2508.htm) and Prof. [Xieping Gao](https://rlc.hunnu.edu.cn/info/1062/2702.htm)) and B.E. degrees from [School of Computer Science](https://jwxy.xtu.edu.cn/), [Xiangtan University (XTU)](https://en.xtu.edu.cn/) in 2023 and 2020, and underwent over three-year research on medical image analysis with [ICIP lab](https://icip.xtu.edu.cn/index.htm) and [MLMIP group](https://github.com/MLMIP). (Contact me: svyj@hnu.edu.cn)**
+**I am currently a Postdoctoral Research Fellow at [School of Artificial Intelligence and Robotics](http://robotics.hnu.edu.cn/) and [National Engineering Research Center for Robot Visual Perception and Control Technology (机器人视觉感知与控制技术国家工程研究中心)](https://robot.hnu.edu.cn/), [Hunan University (HNU)](http://www-en.hnu.edu.cn/), working with Prof. [Min Liu (刘敏)](https://robotics.hnu.edu.cn/info/1176/3087.htm) and Prof. [Yaonan Wang (王耀南院士)](https://robotics.hnu.edu.cn/info/1176/3098.htm). My research interests lie in industrial multimodal vision, robotic embodied intelligence.**
+
+**Prior to that, I received my Ph.D. degree in Control Science and Engineering from [Hunan University (HNU)](http://www-en.hnu.edu.cn/), advised by Prof. [Min Liu (刘敏)](https://robotics.hnu.edu.cn/info/1176/3087.htm).
+, and received my M.Eng. (advised by Prof. [Kai Hu](https://jwxy.xtu.edu.cn/info/1147/2508.htm) and Prof. [Xieping Gao](https://rlc.hunnu.edu.cn/info/1062/2702.htm)) and B.E. degrees from [School of Computer Science](https://jwxy.xtu.edu.cn/), [Xiangtan University (XTU)](https://en.xtu.edu.cn/) in 2023 and 2020, respectively, working at [ICIP lab](https://icip.xtu.edu.cn/index.htm) and [MLMIP group](https://github.com/MLMIP). (Contact me: svyj@hnu.edu.cn)**
 
 [Curriculum Vitae (English)](https://svyj.github.io/files/Curriculum_Vitae_of_SvyJ.pdf) (Last Update: Jun. 12, 2026)
 
 # 🔍 Research Interests
 - Industrial Multimodal Vision
-- Industrial Embodied Intelligence
-- Medical Image Analysis
+- Robotic Embodied Intelligence
 
 
 # 🔥 Recent Updates
