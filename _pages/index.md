@@ -377,7 +377,7 @@ _IEEE Transactions on Multimedia (T-MM)_, 2026<br>
 
 
 # 📖 Educations
-- Sep. 2023 - Now, Hunan University, Ph.D. Candidate.
+- Sep. 2023 - Dec. 2026, Hunan University, Ph.D.
 - Oct. 2020 - Jun. 2023, Xiangtan University, M.E.
 - Sep. 2016 - Jun. 2020, Xiangtan University, B.E.
 
